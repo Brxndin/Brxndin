@@ -17,7 +17,7 @@ Aqui é onde posto meus códigos. Óbvio né.
 * Atualmente tenho usado mais JavaScript e TypeScript. É mais legal.
 * Gosto de aprender sobre conceitos e tecnologias novas.
 * Meus hobbies são jogos, leitura e música.
-* Gosto de personalizar meu Arch Linux, o que me fez aprender um pouco sobre sistemas operacionais. As dotfiles estão disponíveis [aqui](https://github.com/Brxndin/Arch-Hyprland).
+* Gosto de personalizar meu Arch Linux, o que me fez aprender um pouco sobre sistemas operacionais. As dotfiles estão disponíveis [aqui](https://github.com/Brxndin/Vitrus).
 
 <br><br>
 <img src="./assets/ferramentas.gif" width="20%" alt="Ferramentas">
