@@ -38,7 +38,7 @@ Ferramentas que eu uso no dia a dia.
 Repositórios em destaque (porque eu gosto mais deles):
 
 - **[Cripta:](https://github.com/Brxndin/Cripta)** Jogo roguelike feito com HTML, CSS e JavaScript. `Status: parado`
-- **[Arch + Hyprland:](https://github.com/Brxndin/Arch-Hyprland)** Dotfiles das personalizações que fiz (com a grande ajuda do Gemini) no sistema operacional que uso. `Status: atualizado constantemente`
+- **[Vitrus:](https://github.com/Brxndin/Vitrus)** Dotfiles das personalizações que fiz (com a grande ajuda do Gemini) no sistema operacional Arch Linux + compositor Hyprland que uso no dia-a-dia. `Status: atualizado constantemente`
 - **[Magic Flasks:](https://github.com/Brxndin/magic-flasks)** Sistema de simulação de pedidos, preparação e entregas de poções. Foi feito para um trabalho da faculdade e para aprender a integrar design patterns diferentes num mesmo sistema. Foi feito somente com camada client (UI), então os registros são simulados (sem banco de dados). `Status: finalizado`
 - **[RotaFácil:](https://github.com/Brxndin/rota-facil)** Sistema de simulação de encomendas/entregas. Foi feito para um trabalho da faculdade e para aplicar design patterns diferentes num mesmo sistema. Além disso, serviu para aprender como funcionam monorepos. Tem camadas client (UI) e server (API), mas os registros são simulados (sem banco de dados). `Status: finalizado`
 
